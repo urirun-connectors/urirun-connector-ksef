@@ -44,5 +44,5 @@ def test_every_runtime_binding_has_a_logical_contract():
     declared = set(_doc()["contracts"])
     actual = {_scaffold.route_key(uri) for uri in urirun_bindings()["bindings"]}
 
-    assert len(urirun_bindings()["bindings"]) == 39
+    assert len(urirun_bindings()["bindings"]) == 40
     assert actual == declared

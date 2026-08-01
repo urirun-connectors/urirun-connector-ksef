@@ -22,6 +22,7 @@
     "ksef://demo/session/{ref}/invoices",
     "ksef://demo/session/{ref}/upo",
     "ksef://demo/sessions/query/list",
+    "ksef://host/doctor/query/report",
     "ksef://prod/auth/challenge",
     "ksef://prod/cert/enroll",
     "ksef://prod/cert/enrollment-data",
@@ -59,7 +60,8 @@
     "cryptography>=42"
   ],
   "adapterKinds": [
-    "fetch"
+    "fetch",
+    "local-function"
   ],
   "install": {
     "mode": "urirun-extra",

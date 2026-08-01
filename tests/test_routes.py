@@ -10,9 +10,9 @@ def test_bindings_validate_and_cover_environments():
     for env in ("test", "demo", "prod"):
         for route in ("auth/challenge", "session/batch/open", "cert/enroll", "invoices/query"):
             assert f"ksef://{env}/{route}" in uris
-    # 13 logical routes x 3 environments
-    assert len(uris) == 39
-    assert len(uris) % 3 == 0
+    # 13 logical routes x 3 environments plus one host-level readiness route.
+    assert len(uris) == 40
+    assert "ksef://host/doctor/query/report" in uris
 
 
 def test_manifest_matches_bindings():
