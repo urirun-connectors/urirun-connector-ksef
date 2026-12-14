@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:d5b3f2f7ad1f422ac232a38d63f3052acf36e13101f49db46cabdba096b7723a",
+  "entryCount": 40,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:b1c7732c9529dd05822a8628f3c9857096fbb0e644b5ef850688f7e0c295bc3b",
+      "format": "toon@1",
+      "path": "urirun_connector_ksef/generated/ksef-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "KSEF_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:cb1f10c746b9c498001addaf06f67003017be6101a8c401af957882146581fca",
+  "source": "urirun_connector_ksef/connector.registry.policy",
+  "specSha256": "sha256:ffb39a38b619d527c3bb803e552b6fa7273d7381c941007bd6a4b7884539a65a",
+  "target": "urirun_connector_ksef/generated/ksef-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
