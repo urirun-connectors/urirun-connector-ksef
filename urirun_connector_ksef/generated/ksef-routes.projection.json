@@ -1,0 +1,494 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/auth/challenge",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/auth/challenge"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/cert/enroll",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/cert/enroll"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/cert/enrollment-data",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/cert/enrollment-data"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/cert/limits",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/cert/limits"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/invoice/{ksefNumber}",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/invoice/{ksefNumber}"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/invoices/query",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/invoices/query"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/session/batch/open",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/session/batch/open"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/session/online/{ref}/send",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/session/online/{ref}/send"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/session/{ref}/close",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/session/{ref}/close"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/session/{ref}/failed",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/session/{ref}/failed"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/session/{ref}/invoices",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/session/{ref}/invoices"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/session/{ref}/upo",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/session/{ref}/upo"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://demo/sessions/query/list",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://demo/sessions/query/list"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://host/doctor/query/report",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/auth/challenge",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/auth/challenge"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/cert/enroll",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/cert/enroll"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/cert/enrollment-data",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/cert/enrollment-data"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/cert/limits",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/cert/limits"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/invoice/{ksefNumber}",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/invoice/{ksefNumber}"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/invoices/query",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/invoices/query"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/session/batch/open",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/session/batch/open"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/session/online/{ref}/send",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/session/online/{ref}/send"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/session/{ref}/close",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/session/{ref}/close"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/session/{ref}/failed",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/session/{ref}/failed"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/session/{ref}/invoices",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/session/{ref}/invoices"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/session/{ref}/upo",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/session/{ref}/upo"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://prod/sessions/query/list",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://prod/sessions/query/list"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/auth/challenge",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/auth/challenge"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/cert/enroll",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/cert/enroll"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/cert/enrollment-data",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/cert/enrollment-data"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/cert/limits",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/cert/limits"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/invoice/{ksefNumber}",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/invoice/{ksefNumber}"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/invoices/query",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/invoices/query"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/session/batch/open",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/session/batch/open"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/session/online/{ref}/send",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/session/online/{ref}/send"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/session/{ref}/close",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/session/{ref}/close"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/session/{ref}/failed",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/session/{ref}/failed"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/session/{ref}/invoices",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/session/{ref}/invoices"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/session/{ref}/upo",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/session/{ref}/upo"
+    },
+    {
+      "content_sha256": "sha256:7d277432161044025eee35f5e69494db6540f6750c1bb15bb7a510606fbb7cef",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef://test/sessions/query/list",
+      "scheme": "ksef",
+      "source_id": "KSEF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ksef/connector.manifest.json",
+      "uri": "ksef://test/sessions/query/list"
+    }
+  ],
+  "entry_count": 40,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "KSEF_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_ksef/connector.registry.policy",
+  "spec_sha256": "sha256:ffb39a38b619d527c3bb803e552b6fa7273d7381c941007bd6a4b7884539a65a",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
